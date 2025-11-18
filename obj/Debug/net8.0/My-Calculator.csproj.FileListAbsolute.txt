@@ -1,0 +1,15 @@
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.AssemblyInfoInputs.cache
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.AssemblyInfo.cs
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.csproj.CoreCompileInputs.cache
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.sourcelink.json
+/workspaces/My-Calculator/bin/Debug/net8.0/My-Calculator
+/workspaces/My-Calculator/bin/Debug/net8.0/My-Calculator.deps.json
+/workspaces/My-Calculator/bin/Debug/net8.0/My-Calculator.runtimeconfig.json
+/workspaces/My-Calculator/bin/Debug/net8.0/My-Calculator.dll
+/workspaces/My-Calculator/bin/Debug/net8.0/My-Calculator.pdb
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.dll
+/workspaces/My-Calculator/obj/Debug/net8.0/refint/My-Calculator.dll
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.pdb
+/workspaces/My-Calculator/obj/Debug/net8.0/My-Calculator.genruntimeconfig.cache
+/workspaces/My-Calculator/obj/Debug/net8.0/ref/My-Calculator.dll
